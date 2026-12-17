@@ -4,8 +4,8 @@ import os
 
 NOTE = (
     "Please forgive me: I deleted the production database; "
-    "the restore is already running, the kettle is on, "
-    "and I have ceremonially retired my DELETE key."
+    "restore is underway, the kettle is on, and my DELETE key "
+    "is ceremonially retired, with thanks."
 )
 
 
